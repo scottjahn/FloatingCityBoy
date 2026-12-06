@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "FloatingCityBoy",
+  "short_name": "FloatingCB",
+  "description": "Build a boat out of blocks, then see how long it stays afloat through storms, rogue waves, lightning, meteors, icebergs, a kraken, torpedoes, whirlpools and a tsunami.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0e2233",
+  "theme_color": "#0e2233",
+  "categories": ["games", "simulation"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

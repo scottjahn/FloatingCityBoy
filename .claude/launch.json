@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "floatingcityboy",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8139"],
+      "port": 8139
+    }
+  ]
+}
