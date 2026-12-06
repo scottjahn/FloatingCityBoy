@@ -24,7 +24,7 @@ The stats panel tells you before launch whether the boat floats:
 | Lightning rod | Draws strikes within 9 blocks and grounds them |
 | Flak turret | Shoots down meteors and torpedoes, and fights off tentacles |
 
-A budget of $4000 is on by default (turn it off under ⋯). Starter designs: Raft, Tugboat, Iron Turtle.
+A budget of $12,000 (up to 1600 blocks in a 17 × 12 × 31 build area) is on by default (turn it off under ⋯). Starter designs: Raft, Tugboat, Iron Turtle.
 
 **Save / Load** keeps any number of boats on the device (in local storage), with each boat's best time. **⋯ → Share boat code** gives a short text code that **Load → Import** turns back into the boat on another device.
 

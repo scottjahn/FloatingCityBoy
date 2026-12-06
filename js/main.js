@@ -22,7 +22,7 @@ function backToDock() {
   Sim.stop();
   UI.setMode('build');
   Builder.show(true);
-  orbit.dist = 34; orbit.pitch = 0.55;
+  orbit.dist = 42; orbit.pitch = 0.55;
 }
 
 UI.setMode('build');

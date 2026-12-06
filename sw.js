@@ -1,7 +1,7 @@
 // FloatingCityBoy service worker: makes the whole game available offline.
 // Bump VERSION every time the game changes (CI also stamps it with the commit SHA on deploy),
 // and add any new file to FILES so it works offline.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'floatingcityboy-' + VERSION;
 const FILES = [
   './',

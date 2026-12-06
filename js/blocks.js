@@ -29,9 +29,9 @@ const MATS = [
 ];
 const MAT = Object.fromEntries(MATS.map(m => [m.id, m]));
 
-const GRID = { x0: -6, x1: 6, y0: 0, y1: 9, z0: -12, z1: 12 };   // build volume (block centres)
-const MAX_BLOCKS = 900;
-const BUDGET = 4000;
+const GRID = { x0: -8, x1: 8, y0: 0, y1: 11, z0: -15, z1: 15 };   // build volume (block centres)
+const MAX_BLOCKS = 1600;
+const BUDGET = 12000;
 const key = (x, y, z) => x + ',' + y + ',' + z;
 const unkey = k => k.split(',').map(Number);
 

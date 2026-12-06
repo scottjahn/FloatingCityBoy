@@ -67,8 +67,8 @@ const Builder = {
     if (on) {
       orbit.goal = null;
       orbit.target.set(0, DOCK_Y + 2, 0);
-      orbit.bounds = { x: [-14, 14], z: [-18, 18] };
-      orbit.minDist = 8; orbit.maxDist = 70;
+      orbit.bounds = { x: [GRID.x0 - 8, GRID.x1 + 8], z: [GRID.z0 - 6, GRID.z1 + 6] };
+      orbit.minDist = 8; orbit.maxDist = 90;
       orbit.onTap = (e, b) => this.tap(e, b);
       orbit.onHover = e => this.hover(e);
       WATER.ampT = 0.15;
