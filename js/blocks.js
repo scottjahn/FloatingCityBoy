@@ -202,7 +202,19 @@ function presetBlocks(name) {
     }
     put(0, 3, -2, 'turret'); put(0, 3, 2, 'turret');
     put(-2, 3, -5, 'rod'); put(2, 3, 5, 'rod');
+  } else if (name === 'Icebreaker') {
+    // Small and light, so an iceberg shoves it aside instead of grinding through it. A steel skirt
+    // and rubber walls take the scraping; the air tanks stay inside where the ice can't reach them.
+    for (let y = 0; y <= 3; y++) for (let z = -5; z <= 5; z++) for (let x = -3; x <= 3; x++) {
+      const cx = Math.abs(x) - 1, cz = Math.abs(z) - 3;
+      if (cx > 0 && cz > 0 && cx + cz > 2) continue;   // round off the corners
+      const edge = Math.abs(x) === 3 || Math.abs(z) === 5;
+      put(x, y, z, edge ? (y === 0 ? 'steel' : 'rubber')
+        : y === 0 && x === 0 && Math.abs(z) <= 1 ? 'lead'
+        : y === 1 && x === 0 && Math.abs(z) === 2 ? 'pump' : 'tank');
+    }
+    put(0, 4, -2, 'rod'); put(0, 4, 2, 'turret');
   }
   return out;
 }
-const PRESETS = ['Raft', 'Tugboat', 'Iron Turtle'];
+const PRESETS = ['Raft', 'Tugboat', 'Iron Turtle', 'Icebreaker'];

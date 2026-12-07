@@ -89,7 +89,8 @@ function spawnIceberg(lvl) {
         if (pen <= 0) continue;
         const f = Math.min(pen * 90, 160);
         Sim.extra.push({ p: k.wp, f: new THREE.Vector3(dx / d * f, 0, dz / d * f) });
-        const rel = Math.max(0, this.vel.x * dx / d + this.vel.z * dz / d);
+        // closing speed: a boat already being carried along by the berg stops taking crash damage
+        const rel = Math.max(0, (this.vel.x - b.vel.x) * dx / d + (this.vel.z - b.vel.z) * dz / d);
         Sim.damage(k, (pen * 14 + rel * 6) * h * lvl);
         if (Math.random() < h * 6) emit(k.wp.x, k.wp.y, k.wp.z, 1, { speed: 2, color: [0xffffff, 0xcfeaff], size: 0.25, life: 0.6 });
       }
